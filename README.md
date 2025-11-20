@@ -1,1 +1,4 @@
 # BM0_Mad_lib
+I HATE CODE !
+I WILL FIND A WAY TO GET A 4 !
+THANK YOU !!
